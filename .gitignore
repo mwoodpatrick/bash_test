@@ -1,0 +1,19 @@
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# Claude Code local settings (user-specific)
+.claude/settings.local.json
+.claude/plans/
+
+# Allow shared Claude Code config if present
+!.claude/settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
